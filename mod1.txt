@@ -1,0 +1,7 @@
+java core module 1
+1. java program structure and application members
+2. java tokens
+3. java control flow statements
+4. java methods
+5. java predefined maths entities
+6. java io handling 
